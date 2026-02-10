@@ -9,7 +9,7 @@ BASE_DIR = Path(__file__).resolve().parent
 POPPLER_PATH = BASE_DIR / "poppler-25.07.0" / "Library" / "bin"
 
 # Ruta del PDF escaneado
-pdf_path = "PA551067.pdf"
+pdf_path = "PRUEBA01.pdf"
 
 # Convertir cada página del PDF a imágenes
 pages = convert_from_path(pdf_path, dpi=300, poppler_path=POPPLER_PATH)

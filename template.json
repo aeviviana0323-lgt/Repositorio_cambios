@@ -1,0 +1,8 @@
+{
+  "page_layout": "formato_v1",
+  "regions": [
+    {"key":"seccion_1.titulo", "x1":0.38, "y1":0.1, "x2":0.82, "y2":0.14},
+    {"key":"seccion_1.sub_1",  "x1":0.08, "y1":0.15, "x2":0.92, "y2":0.25},
+    {"key":"seccion_1.sub_2",  "x1":0.08, "y1":0.26, "x2":0.92, "y2":0.40}
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "case_id": "2026-01-12-0001",
+  "documents": [
+    {
+      "doc_type": "certificado_defuncion",
+      "source_file": "DOCUMENTOS_CREMACIÓN.pdf",
+      "page_range": [1, 1],
+      "output_pdf": "out/certificado_defuncion.pdf",
+      "sha256": "..."
+    },
+    {
+      "doc_type": "cedula_fallecido",
+      "source_file": "DOCUMENTOS_CREMACIÓN.pdf",
+      "page_range": [2, 2],
+      "output_pdf": "out/cedula_fallecido.pdf",
+      "sha256": "..."
+    },
+    {
+      "doc_type": "carta_autorizacion_cremacion",
+      "source_file": "DOCUMENTOS_CREMACIÓN.pdf",
+      "page_range": [3, 3],
+      "output_pdf": "out/carta_autorizacion_cremacion.pdf",
+      "sha256": "..."
+    },
+    {
+      "doc_type": "cedula_autorizante",
+      "source_file": "DOCUMENTOS_CREMACIÓN.pdf",
+      "page_range": [4, 4],
+      "output_pdf": "out/cedula_autorizante.pdf",
+      "sha256": "..."
+    }
+  ],
+  "form_fields": {
+    "...": "..."
+  },
+  "extraction_audit": {
+    "warnings": [],
+    "low_confidence_fields": []
+  }
+}
