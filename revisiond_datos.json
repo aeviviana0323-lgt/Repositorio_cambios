@@ -1,0 +1,59 @@
+[
+    {
+        "tipo_documento": "DEFUNCION",
+        "numero_certificado": "26028120043853",
+        "fallecido": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "2927726",
+            "primer_apellido": "BECERRA",
+            "segundo_apellido": "MARINO",
+            "primer_nombre": "MISAEL",
+            "segundo_nombre": "DE JESUS",
+            "sexo": "Masculino"
+        },
+        "defuncion": {
+            "fecha": "2026-02-17",
+            "hora": "00:43:00",
+            "pais": "COLOMBIA",
+            "departamento": "BOGOTA, D.C.",
+            "municipio": "BOGOTA, D.C.",
+            "area": "Cabecera Municipal",
+            "tipo": "No fetal",
+            "manera_muerte": "Natural",
+            "pertenencia_etnica": "Ninguno de los anteriores"
+        },
+        "certificador": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "1014297066",
+            "primer_apellido": "GIL",
+            "segundo_apellido": "GOMEZ",
+            "primer_nombre": "JOHAN",
+            "segundo_nombre": "SEBASTIAN",
+            "profesion": "Medico",
+            "registro_profesional": "1014297066"
+        },
+        "certificado": {
+            "fecha_expedicion": "2026-02-17",
+            "departamento_expedicion": "BOGOTA, D.C.",
+            "municipio_expedicion": "BOGOTA, D.C.",
+            "codigo_verificacion": "D048-CBBT-62A8-DA7D"
+        },
+        "_pagina": 1,
+        "_numero": 1
+    },
+    {
+        "tipo_documento": "CEDULA",
+        "numero_identificacion": "2827726",
+        "apellidos": "ESCUERRA MIRAÑO",
+        "nombres": "MICHAEL DE JESUS",
+        "fecha_nacimiento": "25-MAR-1939",
+        "fecha_expedicion": "02-SEP-1989",
+        "lugar_nacimiento": "TUTA (BOYACA)",
+        "lugar_expedicion": "BOGOTA D.C",
+        "sexo": "M",
+        "estatura": "1.67",
+        "grupo_sanguineo": "B+",
+        "_pagina": 2,
+        "_numero": 2
+    }
+]

@@ -1,0 +1,1070 @@
+[
+    {
+        "tipo_documento": "DEFUNCION",
+        "numero_certificado": "26021020043742",
+        "fallecido": {
+            "tipo_documento": "Cédula de ciudadanía",
+            "numero_documento": "20123116",
+            "primer_apellido": "MOLINA",
+            "segundo_apellido": "DE MARTINEZ",
+            "primer_nombre": "MARIA",
+            "segundo_nombre": "RAQUEL",
+            "sexo": "Femenino"
+        },
+        "defuncion": {
+            "fecha": "2026-02-16",
+            "hora": "20:28:00",
+            "pais": "COLOMBIA",
+            "departamento": "BOGOTÁ, D.C.",
+            "municipio": "BOGOTÁ, D.C.",
+            "area": "Cabecera Municipal",
+            "tipo": "No fetal",
+            "manera_muerte": "Natural",
+            "pertenencia_etnica": "Ninguno de los anteriores"
+        },
+        "certificador": {
+            "tipo_documento": "Cédula de ciudadanía",
+            "numero_documento": "1098774184",
+            "primer_apellido": "VILLANUEVA",
+            "segundo_apellido": "JIMENEZ",
+            "primer_nombre": "EDGARDO",
+            "segundo_nombre": null,
+            "profesion": "Médico",
+            "registro_profesional": "1098774184"
+        },
+        "certificado": {
+            "fecha_expedicion": "2026-02-16",
+            "departamento_expedicion": "BOGOTÁ, D.C.",
+            "municipio_expedicion": "BOGOTÁ, D.C.",
+            "codigo_verificacion": "C3BE8A7434280ECF"
+        },
+        "_pagina": 1,
+        "_numero": 1
+    },
+    {
+        "tipo_documento": "CEDULA",
+        "numero_identificacion": "20123116",
+        "apellidos": "MOLINA DE MARTINEZ",
+        "nombres": "MARIA RAQUEL",
+        "fecha_nacimiento": "08-OCT-1936",
+        "fecha_expedicion": "08-AGO-1960",
+        "lugar_nacimiento": "BOGOTA D.C. (CUNDINAMARCA)",
+        "lugar_expedicion": "BOGOTA D.C.",
+        "sexo": "F",
+        "estatura": "1.60",
+        "grupo_sanguineo": "O",
+        "_pagina": 2,
+        "_numero": 2
+    },
+    {
+        "tipo_documento": "DEFUNCION",
+        "numero_certificado": "26029920044129",
+        "fallecido": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "74324704",
+            "primer_apellido": "FRANCO",
+            "segundo_apellido": "AMELIO",
+            "primer_nombre": "ZEA",
+            "segundo_nombre": "RAFAEL",
+            "sexo": "Masculino"
+        },
+        "defuncion": {
+            "fecha": "2026-02-17",
+            "hora": "09:20:00",
+            "pais": "COLOMBIA",
+            "departamento": "BOGOTA, D.C.",
+            "municipio": "BOGOTA, D.C.",
+            "area": "Cabecera Municipal",
+            "tipo": "No fetal",
+            "manera_muerte": "Natural",
+            "pertenencia_etnica": "Ninguno de los anteriores"
+        },
+        "certificador": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "1015482750",
+            "primer_apellido": "SALAZAR",
+            "segundo_apellido": "MONICA",
+            "primer_nombre": "VEGA",
+            "segundo_nombre": "MARIA",
+            "profesion": "Medico",
+            "registro_profesional": "1015482750"
+        },
+        "certificado": {
+            "fecha_expedicion": "2026-02-17",
+            "departamento_expedicion": "BOGOTA, D.C.",
+            "municipio_expedicion": "BOGOTA, D.C.",
+            "codigo_verificacion": "5870-97CF-3E85-FAF6"
+        },
+        "_pagina": 3,
+        "_numero": 3
+    },
+    {
+        "tipo_documento": "CEDULA",
+        "numero_identificacion": "74334704",
+        "apellidos": "ZEA",
+        "nombres": "FRANCO",
+        "fecha_nacimiento": "18-AGO-1969",
+        "fecha_expedicion": "09-OCT-1987",
+        "lugar_nacimiento": "OTANCHE",
+        "lugar_expedicion": "SANTA MARIA",
+        "sexo": "M",
+        "estatura": "1.70",
+        "grupo_sanguineo": "O+",
+        "_pagina": 4,
+        "_numero": 4
+    },
+    {
+        "tipo_documento": "DEFUNCION",
+        "numero_certificado": "26024620041915",
+        "fallecido": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "21172868",
+            "primer_apellido": "ARENAS",
+            "segundo_apellido": "ZABALA",
+            "primer_nombre": "NOHEMA",
+            "segundo_nombre": null,
+            "sexo": "Femenino"
+        },
+        "defuncion": {
+            "fecha": "2026-02-14",
+            "hora": "17:25:00",
+            "pais": "COLOMBIA",
+            "departamento": "BOGOTA D.C.",
+            "municipio": "BOGOTA D.C.",
+            "area": "Cabecera Municipal",
+            "tipo": "No fetal",
+            "manera_muerte": "Natural",
+            "pertenencia_etnica": "Ninguno de los anteriores"
+        },
+        "certificador": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "1020744671",
+            "primer_apellido": "SOTO",
+            "segundo_apellido": "MURETON",
+            "primer_nombre": "YUDY",
+            "segundo_nombre": "ALEXANDRA",
+            "profesion": "Medico",
+            "registro_profesional": "1020744671"
+        },
+        "certificado": {
+            "fecha_expedicion": "2026-02-14",
+            "departamento_expedicion": "BOGOTA D.C.",
+            "municipio_expedicion": "BOGOTA D.C.",
+            "codigo_verificacion": "1488-E2AF-F6A0-03C9"
+        },
+        "_pagina": 5,
+        "_numero": 5
+    },
+    {
+        "tipo_documento": "CEDULA",
+        "numero_identificacion": "21172868",
+        "apellidos": "ARENAS ZABALA",
+        "nombres": "NOHEMA",
+        "fecha_nacimiento": "02-ABR-1951",
+        "fecha_expedicion": "11-JUL-1973",
+        "lugar_nacimiento": "ACACIAS (META)",
+        "lugar_expedicion": "ACACIAS",
+        "sexo": "F",
+        "estatura": "1.56",
+        "grupo_sanguineo": "O+",
+        "_pagina": 6,
+        "_numero": 6
+    },
+    {
+        "tipo_documento": "DEFUNCION",
+        "numero_certificado": "26028120004388",
+        "fallecido": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "2927726",
+            "primer_apellido": "MISAEL",
+            "segundo_apellido": "DE JESUS",
+            "primer_nombre": null,
+            "segundo_nombre": null,
+            "sexo": "Masculino"
+        },
+        "defuncion": {
+            "fecha": "2026-02-17",
+            "hora": "00:43:00",
+            "pais": "COLOMBIA",
+            "departamento": "BOGOTA, D.C.",
+            "municipio": "BOGOTA, D.C.",
+            "area": "Cabecera Municipal",
+            "tipo": "No fetal",
+            "manera_muerte": "Natural",
+            "pertenencia_etnica": "Ninguno de los anteriores"
+        },
+        "certificador": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "1014297066",
+            "primer_apellido": "GOMEZ",
+            "segundo_apellido": "SEBASTIAN",
+            "primer_nombre": "JOHAN",
+            "segundo_nombre": null,
+            "profesion": "Medico",
+            "registro_profesional": "1014297066"
+        },
+        "certificado": {
+            "fecha_expedicion": "2026-02-17",
+            "departamento_expedicion": "BOGOTA, D.C.",
+            "municipio_expedicion": "BOGOTA, D.C.",
+            "codigo_verificacion": "D048CBBZG2ADDAD"
+        },
+        "_pagina": 7,
+        "_numero": 7
+    },
+    {
+        "tipo_documento": "CEDULA",
+        "numero_identificacion": "2527726",
+        "apellidos": "GARCÍA MARIÑO",
+        "nombres": "ISMAEL DE JESÚS",
+        "fecha_nacimiento": "25-MAR-1939",
+        "fecha_expedicion": null,
+        "lugar_nacimiento": "TUTA",
+        "lugar_expedicion": "BOGOTÁ D.C.",
+        "sexo": "M",
+        "estatura": "1.67",
+        "grupo_sanguineo": "B+",
+        "_pagina": 8,
+        "_numero": 8
+    },
+    {
+        "tipo_documento": "DEFUNCION",
+        "numero_certificado": "26028020043472",
+        "fallecido": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "1118029",
+            "primer_apellido": "GUTIERREZ",
+            "segundo_apellido": "ROJAS",
+            "primer_nombre": "SEGUNDO",
+            "segundo_nombre": "CAMPO ELIAS",
+            "sexo": "Masculino"
+        },
+        "defuncion": {
+            "fecha": "2026-02-16",
+            "hora": "14:50:00",
+            "pais": "COLOMBIA",
+            "departamento": "BOGOTA D.C.",
+            "municipio": "BOGOTA D.C.",
+            "area": "Cabecera Municipal",
+            "tipo": "No fetal",
+            "manera_muerte": "Natural",
+            "pertenencia_etnica": "Ninguno de los anteriores"
+        },
+        "certificador": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "1140838693",
+            "primer_apellido": "FUENTES",
+            "segundo_apellido": "CABANA",
+            "primer_nombre": "SAID",
+            "segundo_nombre": "EFRAIN",
+            "profesion": "Medico",
+            "registro_profesional": "1140838693"
+        },
+        "certificado": {
+            "fecha_expedicion": "2026-02-16",
+            "departamento_expedicion": "BOGOTA D.C.",
+            "municipio_expedicion": "BOGOTA D.C.",
+            "codigo_verificacion": "17FA-CF1C-8C1D-2B5C"
+        },
+        "_pagina": 9,
+        "_numero": 9
+    },
+    {
+        "tipo_documento": "CEDULA",
+        "numero_identificacion": "1116028",
+        "apellidos": "GUTIERREZ ROJAS",
+        "nombres": "SEGUNDO CAMPO ELIAS",
+        "fecha_nacimiento": "22-AGO-1932",
+        "fecha_expedicion": "05-OCT-1955",
+        "lugar_nacimiento": "PUEBLOVIEJO",
+        "lugar_expedicion": "JERICO",
+        "sexo": "M",
+        "estatura": "1.63",
+        "grupo_sanguineo": "O+",
+        "_pagina": 10,
+        "_numero": 10
+    },
+    {
+        "tipo_documento": "DEFUNCION",
+        "numero_certificado": "26027920043795",
+        "fallecido": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "30315480",
+            "primer_apellido": "RODRIGUEZ",
+            "segundo_apellido": "ESPERANZA",
+            "primer_nombre": "SANTAMARIA",
+            "segundo_nombre": null,
+            "sexo": "Femenino"
+        },
+        "defuncion": {
+            "fecha": "2026-02-16",
+            "hora": "22:35:00",
+            "pais": "COLOMBIA",
+            "departamento": "BOGOTÁ, D.C.",
+            "municipio": "BOGOTÁ, D.C.",
+            "area": "Cabecera Municipal",
+            "tipo": "No fetal",
+            "manera_muerte": "Natural",
+            "pertenencia_etnica": "Ninguno de los anteriores"
+        },
+        "certificador": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "1127590980",
+            "primer_apellido": "OLIVERA",
+            "segundo_apellido": "DIAZ",
+            "primer_nombre": "MIGUEL",
+            "segundo_nombre": "ALFREDO",
+            "profesion": "Médico",
+            "registro_profesional": "1127590980"
+        },
+        "certificado": {
+            "fecha_expedicion": "2026-02-16",
+            "departamento_expedicion": "BOGOTÁ, D.C.",
+            "municipio_expedicion": "BOGOTÁ, D.C.",
+            "codigo_verificacion": "08EB-D6D9-288A-AFE6"
+        },
+        "_pagina": 11,
+        "_numero": 11
+    },
+    {
+        "tipo_documento": "CEDULA",
+        "numero_identificacion": "30315480",
+        "apellidos": "RODRIGUEZ",
+        "nombres": "ESPERANZA",
+        "fecha_nacimiento": "20-AGO-1965",
+        "fecha_expedicion": "30-JUL-1988",
+        "lugar_nacimiento": "BARRANQUILLA",
+        "lugar_expedicion": "MANIZALES",
+        "sexo": "F",
+        "estatura": "1.44",
+        "grupo_sanguineo": "O+",
+        "_pagina": 12,
+        "_numero": 12
+    },
+    {
+        "tipo_documento": "DEFUNCION",
+        "numero_certificado": "2601243200043634",
+        "fallecido": {
+            "tipo_documento": "Cédula de ciudadanía",
+            "numero_documento": "17104606",
+            "primer_apellido": "GARCIA",
+            "segundo_apellido": "HERNANDO",
+            "primer_nombre": null,
+            "segundo_nombre": null,
+            "sexo": "Masculino"
+        },
+        "defuncion": {
+            "fecha": "2028-02-16",
+            "hora": "17:50:00",
+            "pais": "COLOMBIA",
+            "departamento": "BOGOTA D.C.",
+            "municipio": "BOGOTA D.C.",
+            "area": "Cabecera Municipal",
+            "tipo": "No fetal",
+            "manera_muerte": "Natural",
+            "pertenencia_etnica": "Ninguno de los anteriores"
+        },
+        "certificador": {
+            "tipo_documento": "Cédula de ciudadanía",
+            "numero_documento": "1067597176",
+            "primer_apellido": "BORRERO",
+            "segundo_apellido": "PACHON",
+            "primer_nombre": "ROBERT",
+            "segundo_nombre": "ANTONIO",
+            "profesion": "Médico",
+            "registro_profesional": "1067597176"
+        },
+        "certificado": {
+            "fecha_expedicion": "2028-02-16",
+            "departamento_expedicion": "BOGOTA D.C.",
+            "municipio_expedicion": "BOGOTA D.C.",
+            "codigo_verificacion": null
+        },
+        "_pagina": 13,
+        "_numero": 13
+    },
+    {
+        "tipo_documento": "CEDULA",
+        "numero_identificacion": "1210440",
+        "apellidos": "HERNANDO",
+        "nombres": null,
+        "fecha_nacimiento": "24-MAY-1943",
+        "fecha_expedicion": "17-AGO-1965",
+        "lugar_nacimiento": "SOCHA (BOYACA)",
+        "lugar_expedicion": "BOGOTA D.C.",
+        "sexo": "M",
+        "estatura": "1.75",
+        "grupo_sanguineo": "O+",
+        "_pagina": 14,
+        "_numero": 14
+    },
+    {
+        "tipo_documento": "DEFUNCION",
+        "numero_certificado": "28029020004370",
+        "fallecido": {
+            "tipo_documento": "Cédula de ciudadanía",
+            "numero_documento": "41719350",
+            "primer_apellido": "DE SANCHEZ",
+            "segundo_apellido": null,
+            "primer_nombre": "TERESA",
+            "segundo_nombre": null,
+            "sexo": "Femenino"
+        },
+        "defuncion": {
+            "fecha": "2026-02-16",
+            "hora": "18:00:00",
+            "pais": "COLOMBIA",
+            "departamento": "BOGOTÁ, D.C.",
+            "municipio": "BOGOTÁ, D.C.",
+            "area": "Cabecera Municipal",
+            "tipo": "No fetal",
+            "manera_muerte": "Natural",
+            "pertenencia_etnica": "Ninguno de los anteriores"
+        },
+        "certificador": {
+            "tipo_documento": "Cédula de ciudadanía",
+            "numero_documento": "1235041012",
+            "primer_apellido": "DURANGO",
+            "segundo_apellido": "ESPINOSA",
+            "primer_nombre": "YEIDER",
+            "segundo_nombre": "ALBERTO",
+            "profesion": "Médico",
+            "registro_profesional": "1235041012"
+        },
+        "certificado": {
+            "fecha_expedicion": "2026-02-16",
+            "departamento_expedicion": "BOGOTÁ, D.C.",
+            "municipio_expedicion": "BOGOTÁ, D.C.",
+            "codigo_verificacion": "0397"
+        },
+        "_pagina": 15,
+        "_numero": 15
+    },
+    {
+        "tipo_documento": "CEDULA",
+        "numero_identificacion": "41719350",
+        "apellidos": "CALDERON DE SANCHEZ",
+        "nombres": "TERESA",
+        "fecha_nacimiento": null,
+        "fecha_expedicion": null,
+        "lugar_nacimiento": null,
+        "lugar_expedicion": null,
+        "sexo": "F",
+        "estatura": "1.59",
+        "grupo_sanguineo": "A+",
+        "_pagina": 16,
+        "_numero": 16
+    },
+    {
+        "tipo_documento": "DEFUNCION",
+        "numero_certificado": "26024820043880",
+        "fallecido": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "17164868",
+            "primer_apellido": "SANTIAGO",
+            "segundo_apellido": null,
+            "primer_nombre": "ISMAEL",
+            "segundo_nombre": null,
+            "sexo": "Masculino"
+        },
+        "defuncion": {
+            "fecha": "2026-02-16",
+            "hora": "17:30:00",
+            "pais": "COLOMBIA",
+            "departamento": "BOGOTA, D.C.",
+            "municipio": "BOGOTA, D.C.",
+            "area": "Cabecera Municipal",
+            "tipo": "No fetal",
+            "manera_muerte": "Natural",
+            "pertenencia_etnica": "Ninguno de los anteriores"
+        },
+        "certificador": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "1118875545",
+            "primer_apellido": "ROYS",
+            "segundo_apellido": "REDONDO",
+            "primer_nombre": "KIARA",
+            "segundo_nombre": "DANIELA",
+            "profesion": "Médico",
+            "registro_profesional": "1118875545"
+        },
+        "certificado": {
+            "fecha_expedicion": "2026-02-17",
+            "departamento_expedicion": "BOGOTA, D.C.",
+            "municipio_expedicion": "BOGOTA, D.C.",
+            "codigo_verificacion": "3960-A2EC-4780-8E59"
+        },
+        "_pagina": 17,
+        "_numero": 17
+    },
+    {
+        "tipo_documento": "CEDULA",
+        "numero_identificacion": "17164868",
+        "apellidos": "ISABEL",
+        "nombres": "SANTIAGO",
+        "fecha_nacimiento": "20-AGO-1936",
+        "fecha_expedicion": "17-MAY-1968",
+        "lugar_nacimiento": "FOMEQUE (CUNDINAMARCA)",
+        "lugar_expedicion": "BOGOTA D.C.",
+        "sexo": "M",
+        "estatura": "1.65",
+        "grupo_sanguineo": "O+",
+        "_pagina": 18,
+        "_numero": 18
+    },
+    {
+        "tipo_documento": "DEFUNCION",
+        "numero_certificado": "26024920043561",
+        "fallecido": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "20332608",
+            "primer_apellido": "CASTRO",
+            "segundo_apellido": null,
+            "primer_nombre": "PRISCELIA",
+            "segundo_nombre": null,
+            "sexo": "Femenino"
+        },
+        "defuncion": {
+            "fecha": "2026-02-16",
+            "hora": "17:08:00",
+            "pais": "COLOMBIA",
+            "departamento": "BOGOTA D.C.",
+            "municipio": "BOGOTA D.C.",
+            "area": "Cabecera Municipal",
+            "tipo": "No fetal",
+            "manera_muerte": "Natural",
+            "pertenencia_etnica": "Ninguno de los anteriores"
+        },
+        "certificador": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "1001197904",
+            "primer_apellido": "GARCIA",
+            "segundo_apellido": "PEREIRA",
+            "primer_nombre": "DANIELA",
+            "segundo_nombre": null,
+            "profesion": "Medico",
+            "registro_profesional": "1001197904"
+        },
+        "certificado": {
+            "fecha_expedicion": "2026-02-16",
+            "departamento_expedicion": "BOGOTA D.C.",
+            "municipio_expedicion": "BOGOTA D.C.",
+            "codigo_verificacion": "9100B6E43387607"
+        },
+        "_pagina": 19,
+        "_numero": 19
+    },
+    {
+        "tipo_documento": "CEDULA",
+        "numero_identificacion": "20332608",
+        "apellidos": "CASTRO",
+        "nombres": "PRISCELIA",
+        "fecha_nacimiento": "07-AGO-1943",
+        "fecha_expedicion": "14-ENE-1965",
+        "lugar_nacimiento": "FACATATIVA",
+        "lugar_expedicion": "BOGOTA D.C.",
+        "sexo": "F",
+        "estatura": "1.48",
+        "grupo_sanguineo": "A+",
+        "_pagina": 20,
+        "_numero": 20
+    },
+    {
+        "tipo_documento": "DEFUNCION",
+        "numero_certificado": "26025922004391​8",
+        "fallecido": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "3172530",
+            "primer_apellido": "SANTANA",
+            "segundo_apellido": "PAEZ",
+            "primer_nombre": "VICTOR",
+            "segundo_nombre": "JULIO",
+            "sexo": "Masculino"
+        },
+        "defuncion": {
+            "fecha": "2028-02-16",
+            "hora": "22:30:00",
+            "pais": "COLOMBIA",
+            "departamento": "BOGOTÁ, D.C.",
+            "municipio": "BOGOTÁ, D.C.",
+            "area": "Cabecera Municipal",
+            "tipo": "No fetal",
+            "manera_muerte": "Natural",
+            "pertenencia_etnica": "Ninguno de los anteriores"
+        },
+        "certificador": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "79504841",
+            "primer_apellido": "Chaparro",
+            "segundo_apellido": "Romero",
+            "primer_nombre": "Julian",
+            "segundo_nombre": "Octavio",
+            "profesion": "Médico",
+            "registro_profesional": "79504841"
+        },
+        "certificado": {
+            "fecha_expedicion": "2028-02-17",
+            "departamento_expedicion": "BOGOTÁ, D.C.",
+            "municipio_expedicion": "BOGOTÁ",
+            "codigo_verificacion": "2155-6D60-7206-DC23"
+        },
+        "_pagina": 21,
+        "_numero": 21
+    },
+    {
+        "tipo_documento": "CEDULA",
+        "numero_identificacion": "5172530",
+        "apellidos": "PAEZ",
+        "nombres": "SANTIAHA",
+        "fecha_nacimiento": "17-JUN-1957",
+        "fecha_expedicion": "11-SEP-1978",
+        "lugar_nacimiento": "SIMIJACA",
+        "lugar_expedicion": "SIMIJACA",
+        "sexo": "M",
+        "estatura": "1.57",
+        "grupo_sanguineo": "O+",
+        "_pagina": 22,
+        "_numero": 22
+    },
+    {
+        "tipo_documento": "DEFUNCION",
+        "numero_certificado": "26018020002126",
+        "fallecido": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "79563537",
+            "primer_apellido": "GONZALEZ",
+            "segundo_apellido": null,
+            "primer_nombre": "MISAEL",
+            "segundo_nombre": null,
+            "sexo": "Masculino"
+        },
+        "defuncion": {
+            "fecha": "2026-02-16",
+            "hora": "20:28:00",
+            "pais": "COLOMBIA",
+            "departamento": "BOGOTA D.C.",
+            "municipio": "BOGOTA D.C.",
+            "area": "Cabecera Municipal",
+            "tipo": "No fetal",
+            "manera_muerte": "Natural",
+            "pertenencia_etnica": "Ninguno de los anteriores"
+        },
+        "certificador": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "1233500091",
+            "primer_apellido": "GUECHA",
+            "segundo_apellido": "BAUTISTA",
+            "primer_nombre": "JESSICA",
+            "segundo_nombre": "PAOLA",
+            "profesion": "Medico",
+            "registro_profesional": "1233500091"
+        },
+        "certificado": {
+            "fecha_expedicion": "2026-02-16",
+            "departamento_expedicion": "BOGOTA D.C.",
+            "municipio_expedicion": "BOGOTA D.C.",
+            "codigo_verificacion": "0862-3762-0BA2-82BC"
+        },
+        "_pagina": 23,
+        "_numero": 23
+    },
+    {
+        "tipo_documento": "CEDULA",
+        "numero_identificacion": "79683367",
+        "apellidos": "GONZALEZ GALINDO",
+        "nombres": "MIGUEL",
+        "fecha_nacimiento": null,
+        "fecha_expedicion": "10-OCT-1990",
+        "lugar_nacimiento": null,
+        "lugar_expedicion": "BOGOTA D.C",
+        "sexo": "M",
+        "estatura": "1.80",
+        "grupo_sanguineo": "A+",
+        "_pagina": 24,
+        "_numero": 24
+    },
+    {
+        "tipo_documento": "DEFUNCION",
+        "numero_certificado": "26026040043629",
+        "fallecido": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "52373536",
+            "primer_apellido": "OSORIO",
+            "segundo_apellido": "RUBYLENE",
+            "primer_nombre": null,
+            "segundo_nombre": null,
+            "sexo": "Femenino"
+        },
+        "defuncion": {
+            "fecha": "2026-02-14",
+            "hora": "15:44:00",
+            "pais": "COLOMBIA",
+            "departamento": "BOGOTA, D.C.",
+            "municipio": "BOGOTA, D.C.",
+            "area": "Cabecera Municipal",
+            "tipo": "No fetal",
+            "manera_muerte": "Natural",
+            "pertenencia_etnica": "Ninguno de los anteriores"
+        },
+        "certificador": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "1015450538",
+            "primer_apellido": "GONZALEZ",
+            "segundo_apellido": "CARRASCO",
+            "primer_nombre": "JOHANNA",
+            "segundo_nombre": "CATALIÑA",
+            "profesion": "Medico",
+            "registro_profesional": "1015450538"
+        },
+        "certificado": {
+            "fecha_expedicion": "2026-02-16",
+            "departamento_expedicion": "BOGOTA, D.C.",
+            "municipio_expedicion": "BOGOTA, D.C.",
+            "codigo_verificacion": "0484-39D5-0049-22FD"
+        },
+        "_pagina": 25,
+        "_numero": 25
+    },
+    {
+        "tipo_documento": "CEDULA",
+        "numero_identificacion": "82373536",
+        "apellidos": "ROMERO OSORIO",
+        "nombres": "RUBYLENE",
+        "fecha_nacimiento": "29-MAY-1976",
+        "fecha_expedicion": "02-AGO-1986",
+        "lugar_nacimiento": "PUERTO LLERAS",
+        "lugar_expedicion": "BOGOTA D.C.",
+        "sexo": "F",
+        "estatura": "1.62",
+        "grupo_sanguineo": "O+",
+        "_pagina": 26,
+        "_numero": 26
+    },
+    {
+        "tipo_documento": "DEFUNCION",
+        "numero_certificado": null,
+        "fallecido": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "52373536",
+            "primer_apellido": "ROMERO",
+            "segundo_apellido": "OSORIO",
+            "primer_nombre": "RUBYLENE",
+            "segundo_nombre": null,
+            "sexo": null
+        },
+        "defuncion": {
+            "fecha": "2026-02-14",
+            "hora": null,
+            "pais": "COLOMBIA",
+            "departamento": "BOGOTA D.C.",
+            "municipio": "BOGOTA D.C.",
+            "area": null,
+            "tipo": null,
+            "manera_muerte": null,
+            "pertenencia_etnica": null
+        },
+        "certificador": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "1015450338",
+            "primer_apellido": "GONZÁLEZ",
+            "segundo_apellido": "CARRASCO",
+            "primer_nombre": "JOHANNA",
+            "segundo_nombre": "CATALINA",
+            "profesion": "Patóloga",
+            "registro_profesional": "1015450338"
+        },
+        "certificado": {
+            "fecha_expedicion": "2026-02-16",
+            "departamento_expedicion": "BOGOTA D.C.",
+            "municipio_expedicion": "BOGOTA D.C.",
+            "codigo_verificacion": null
+        },
+        "_pagina": 27,
+        "_numero": 27
+    },
+    {
+        "tipo_documento": "DEFUNCION",
+        "numero_certificado": "26021820043648",
+        "fallecido": {
+            "tipo_documento": "Cédula de ciudadanía",
+            "numero_documento": "20340794",
+            "primer_apellido": "CHAPARRO",
+            "segundo_apellido": "ROSARIO",
+            "primer_nombre": null,
+            "segundo_nombre": null,
+            "sexo": "Femenino"
+        },
+        "defuncion": {
+            "fecha": "2026-02-16",
+            "hora": "16:00:00",
+            "pais": "COLOMBIA",
+            "departamento": "BOGOTÁ, D.C.",
+            "municipio": "BOGOTÁ, D.C.",
+            "area": "Cabecera Municipal",
+            "tipo": "No fetal",
+            "manera_muerte": "Natural",
+            "pertenencia_etnica": "Ninguno de los anteriores"
+        },
+        "certificador": {
+            "tipo_documento": "Cédula de ciudadanía",
+            "numero_documento": "19263069",
+            "primer_apellido": "PAEZ",
+            "segundo_apellido": "SALGADO",
+            "primer_nombre": "JESUS",
+            "segundo_nombre": "EDUA",
+            "profesion": "Médico",
+            "registro_profesional": "11257"
+        },
+        "certificado": {
+            "fecha_expedicion": "2026-02-16",
+            "departamento_expedicion": "BOGOTÁ, D.C.",
+            "municipio_expedicion": "BOGOTÁ, D.C.",
+            "codigo_verificacion": null
+        },
+        "_pagina": 28,
+        "_numero": 28
+    },
+    {
+        "tipo_documento": "CEDULA",
+        "numero_identificacion": "20340794",
+        "apellidos": "ROSARIO",
+        "nombres": "FAJARDO CHAPARRO",
+        "fecha_nacimiento": "11-DIC-1943",
+        "fecha_expedicion": "21-ABR-1965",
+        "lugar_nacimiento": "BOGOTA D.C.",
+        "lugar_expedicion": "BOGOTA D.C.",
+        "sexo": "F",
+        "estatura": "1.55",
+        "grupo_sanguineo": null,
+        "_pagina": 29,
+        "_numero": 29
+    },
+    {
+        "tipo_documento": "DEFUNCION",
+        "numero_certificado": "26012520014562",
+        "fallecido": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": null,
+            "primer_apellido": "DE ZARRATE",
+            "segundo_apellido": null,
+            "primer_nombre": "ANA",
+            "segundo_nombre": "RITA",
+            "sexo": "Femenino"
+        },
+        "defuncion": {
+            "fecha": "2026-02-16",
+            "hora": "18:23:00",
+            "pais": "COLOMBIA",
+            "departamento": "BOGOTA D.C.",
+            "municipio": "BOGOTA D.C.",
+            "area": "Cabecera Municipal",
+            "tipo": "No fetal",
+            "manera_muerte": "Natural",
+            "pertenencia_etnica": "Alguien de los anteriores"
+        },
+        "certificador": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "22808380",
+            "primer_apellido": "PADILLA",
+            "segundo_apellido": "MARTINEZ",
+            "primer_nombre": "LUZ",
+            "segundo_nombre": "NEY",
+            "profesion": "Medico",
+            "registro_profesional": "22808380"
+        },
+        "certificado": {
+            "fecha_expedicion": "2026-02-16",
+            "departamento_expedicion": "BOGOTA D.C.",
+            "municipio_expedicion": "BOGOTA D.C.",
+            "codigo_verificacion": "FFF8C337F2114G74"
+        },
+        "_pagina": 30,
+        "_numero": 30
+    },
+    {
+        "tipo_documento": "CEDULA",
+        "numero_identificacion": "20104838",
+        "apellidos": "GUZMAN DE ZARRATE",
+        "nombres": "ANA RITA",
+        "fecha_nacimiento": "04-MAY-1933",
+        "fecha_expedicion": "06-NOV-1959",
+        "lugar_nacimiento": "VALLE DE SAN JUAN",
+        "lugar_expedicion": "BOGOTA D.C.",
+        "sexo": "F",
+        "estatura": "1.55",
+        "grupo_sanguineo": "A+",
+        "_pagina": 31,
+        "_numero": 31
+    },
+    {
+        "tipo_documento": "DEFUNCION",
+        "numero_certificado": "26025220043602",
+        "fallecido": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "14196155",
+            "primer_apellido": "BERNATE",
+            "segundo_apellido": null,
+            "primer_nombre": "LISANDRO",
+            "segundo_nombre": null,
+            "sexo": "Masculino"
+        },
+        "defuncion": {
+            "fecha": "2026-02-16",
+            "hora": "16:12:00",
+            "pais": "COLOMBIA",
+            "departamento": "BOGOTA, D.C.",
+            "municipio": "BOGOTA, D.C.",
+            "area": "Cabecera Municipal",
+            "tipo": "No fetal",
+            "manera_muerte": "Natural",
+            "pertenencia_etnica": "Ninguno de los anteriores"
+        },
+        "certificador": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "1019121045",
+            "primer_apellido": "POSADA",
+            "segundo_apellido": "AMEZQUITA",
+            "primer_nombre": "NICOLAS",
+            "segundo_nombre": "ALEJANDRO",
+            "profesion": "Medico",
+            "registro_profesional": "1019121045"
+        },
+        "certificado": {
+            "fecha_expedicion": "2026-02-16",
+            "departamento_expedicion": "BOGOTA, D.C.",
+            "municipio_expedicion": "BOGOTA, D.C.",
+            "codigo_verificacion": "75BE78EF85D58172"
+        },
+        "_pagina": 32,
+        "_numero": 32
+    },
+    {
+        "tipo_documento": "CEDULA",
+        "numero_identificacion": "1082947363",
+        "apellidos": null,
+        "nombres": null,
+        "fecha_nacimiento": null,
+        "fecha_expedicion": null,
+        "lugar_nacimiento": null,
+        "lugar_expedicion": null,
+        "sexo": null,
+        "estatura": null,
+        "grupo_sanguineo": null,
+        "_pagina": 33,
+        "_numero": 33
+    },
+    {
+        "tipo_documento": "DEFUNCION",
+        "numero_certificado": "26024730043809",
+        "fallecido": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "1032693396",
+            "primer_apellido": "ALVAREZ",
+            "segundo_apellido": null,
+            "primer_nombre": "FONSECA",
+            "segundo_nombre": "LIGIA MARIA",
+            "sexo": "Femenino"
+        },
+        "defuncion": {
+            "fecha": "2026-02-16",
+            "hora": "16:30:00",
+            "pais": "COLOMBIA",
+            "departamento": "BOGOTA, D.C.",
+            "municipio": "BOGOTA, D.C.",
+            "area": "Cabecera Municipal",
+            "tipo": "No fetal",
+            "manera_muerte": "Natural",
+            "pertenencia_etnica": "Ninguno de los anteriores"
+        },
+        "certificador": {
+            "tipo_documento": "Cedula de ciudadania",
+            "numero_documento": "1143839179",
+            "primer_apellido": "Castro",
+            "segundo_apellido": "Perez",
+            "primer_nombre": "Juliana",
+            "segundo_nombre": null,
+            "profesion": "Medico",
+            "registro_profesional": "1143839179"
+        },
+        "certificado": {
+            "fecha_expedicion": "2026-02-16",
+            "departamento_expedicion": "BOGOTA, D.C.",
+            "municipio_expedicion": "BOGOTA, D.C.",
+            "codigo_verificacion": "4E1F-FF36-3E2D-247C"
+        },
+        "_pagina": 35,
+        "_numero": 34
+    },
+    {
+        "tipo_documento": "CEDULA",
+        "numero_identificacion": "1032683396",
+        "apellidos": "ALVAREZ FONSECA",
+        "nombres": "LIGIA MARIA",
+        "fecha_nacimiento": "09-OCT-1935",
+        "fecha_expedicion": "01-FEB-2017",
+        "lugar_nacimiento": "BOGOTA D.C.",
+        "lugar_expedicion": "BOGOTA D.C.",
+        "sexo": "F",
+        "estatura": "1.50",
+        "grupo_sanguineo": "O+",
+        "_pagina": 36,
+        "_numero": 35
+    },
+    {
+        "tipo_documento": "DEFUNCION",
+        "numero_certificado": "26029320043562",
+        "fallecido": {
+            "tipo_documento": "Cédula de ciudadanía",
+            "numero_documento": "17069804",
+            "primer_apellido": "GUEVARA",
+            "segundo_apellido": null,
+            "primer_nombre": "ALEJANDRO",
+            "segundo_nombre": null,
+            "sexo": "Masculino"
+        },
+        "defuncion": {
+            "fecha": "2026-02-16",
+            "hora": "16:46:00",
+            "pais": "COLOMBIA",
+            "departamento": "BOGOTA, D.C.",
+            "municipio": "BOGOTA, D.C.",
+            "area": "Cabecera Municipal",
+            "tipo": "No fetal",
+            "manera_muerte": "Natural",
+            "pertenencia_etnica": "Ninguno de los anteriores"
+        },
+        "certificador": {
+            "tipo_documento": "Cédula de ciudadanía",
+            "numero_documento": "1020842336",
+            "primer_apellido": "SIERRA",
+            "segundo_apellido": "USECHE",
+            "primer_nombre": "MARIANA",
+            "segundo_nombre": null,
+            "profesion": "Médico",
+            "registro_profesional": "1020842336"
+        },
+        "certificado": {
+            "fecha_expedicion": "2026-02-16",
+            "departamento_expedicion": "BOGOTA, D.C.",
+            "municipio_expedicion": "BOGOTA, D.C.",
+            "codigo_verificacion": "4EAA-07FF-CD80-79E8"
+        },
+        "_pagina": 37,
+        "_numero": 36
+    },
+    {
+        "tipo_documento": "CEDULA",
+        "numero_identificacion": "37052004",
+        "apellidos": "ALEJANDRO",
+        "nombres": null,
+        "fecha_nacimiento": "15-DIC-1953",
+        "fecha_expedicion": "15-DIC-1953",
+        "lugar_nacimiento": null,
+        "lugar_expedicion": "BOGOTA D.C",
+        "sexo": "M",
+        "estatura": "0.5",
+        "grupo_sanguineo": null,
+        "_pagina": 38,
+        "_numero": 37
+    }
+]
